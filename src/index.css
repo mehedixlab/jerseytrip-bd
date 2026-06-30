@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+
+/* Tailwind v4-এ ডিফল্ট sans ফন্ট হিসেবে সেট করা */
+@theme {
+  --font-sans: 'Hind Siliguri', sans-serif;
+}
+
+/* পুরো ওয়েবসাইটের ফন্ট সাইজ স্ট্যান্ডার্ড ও বড় করার গ্লোবাল নিয়ম */
+html {
+  font-size: 16px; /* স্ট্যান্ডার্ড ব্রাউজার বেস সাইজ */
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1.1rem; /* বাংলা ফন্ট সহজে পড়ার জন্য বেস সাইজ সামান্য বাড়িয়ে ১৭.৫ পিক্সেল করা হলো */
+  line-height: 1.8; /* দুটি লাইনের মাঝে পর্যাপ্ত জায়গা দেওয়া হলো যাতে পড়তে চোখের ক্লান্তি না আসে */
+  color: #1f2937; /* লেখার রঙ গাঢ় ধূসর (gray-800) করা হলো যা মডার্ন ডিজাইনে স্ট্যান্ডার্ড */
+}
+
+/* ওয়েবসাইটের সব প্রধান শিরোনামের (Headings) সাইজ স্বয়ংক্রিয়ভাবে স্ট্যান্ডার্ড করা হলো */
+h1 {
+  font-size: 2.25rem !important; /* বড় শিরোনামের জন্য */
+  font-weight: 700 !important;
+}
+
+h2 {
+  font-size: 1.75rem !important; /* সেকশন শিরোনামের জন্য */
+  font-weight: 700 !important;
+}
+
+h3 {
+  font-size: 1.35rem !important; /* কার্ড বা ছোট শিরোনামের জন্য */
+  font-weight: 600 !important;
+}
+
+/* ইনপুট ফিল্ড ও বাটনের টেক্সট সাইজও কিছুটা অপটিমাইজ করা হলো */
+input, textarea, select, button {
+  font-size: 1rem !important;
+}
